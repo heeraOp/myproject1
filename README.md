@@ -1,4 +1,4 @@
 hello
-Hi i am gia
+Hi i am a student
 
 I am good
